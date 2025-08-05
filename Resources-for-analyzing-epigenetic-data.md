@@ -1,9 +1,12 @@
-## Review paper for single-cell ATAC-seq analysis
+## Review paper 
+
+* Single-cell ATAC-seq analysis
 
 https://www.sciencedirect.com/science/article/pii/S2001037020303019?via%3Dihub   
 https://www.nature.com/articles/s41467-024-53089-5
 
-## Github repositories:
+## Github repositories
+
 * pinellolab/haystack_bio (python): https://github.com/pinellolab/haystack_bio 
 
 This repository focuses on analyzing epigenetic variability using data from ChIP-seq, DNase-Seq, and ATAC-seq. It includes features for highlighting enriched TF motifs and quantifying their activity.
