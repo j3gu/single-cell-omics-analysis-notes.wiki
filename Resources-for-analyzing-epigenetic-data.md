@@ -1,6 +1,6 @@
 Review paper for single-cell ATAC-seq analysis
-[https://www.sciencedirect.com/science/article/pii/S2001037020303019?via%3Dihub]
-[https://www.nature.com/articles/s41467-024-53089-5]
+https://www.sciencedirect.com/science/article/pii/S2001037020303019?via%3Dihub
+https://www.nature.com/articles/s41467-024-53089-5
 
 Github repositories:
 * pinellolab/haystack_bio (python): https://github.com/pinellolab/haystack_bio
